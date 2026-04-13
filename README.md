@@ -22,6 +22,8 @@ Welcome to my GitHub! I'm passionate about building tools that automate, analyze
 - [DrinkingGameMobile](https://github.com/cfd24/DrinkingGameMobile): Mobile app for party games
 - [steam_scraper](https://github.com/cfd24org/steam_scraper): Steam game data scraper
 
+Note: I organize many of my projects under the [cfd24org](https://github.com/cfd24org) organization for easier management—feel free to browse there for more of my work!
+
 ## 📫 Contact
 - Email: crisostomodunn24@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/crisostomo-dunn/)
